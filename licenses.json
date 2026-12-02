@@ -628,7 +628,9 @@
       "licenses": {
         "Universe": {
           "enabled": true,
-          "ids": [],
+          "ids": [
+            10780484641
+          ],
           "expiresAt": 0,
           "note": "Lifetime universe licenses for JVFreecam"
         },
