@@ -640,15 +640,16 @@
         "User": {
           "enabled": true,
           "ids": [
-            4564564649,
-            34879728
+            4564564649
           ],
           "expiresAt": 0,
           "note": "Users licensed for all personally owned JVFreecam experiences"
         },
         "Community": {
           "enabled": true,
-          "ids": [],
+          "ids": [
+            34879728
+          ],
           "expiresAt": 0,
           "note": "Communities licensed for all JVFreecam community-owned experiences"
         }
