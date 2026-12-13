@@ -192,7 +192,8 @@
             134639111,
             8958396643,
             8911177631,
-            9705884537
+            9705884537,
+            8639319551
           ],
           "expiresAt": 0,
           "note": "Users licensed for all personally owned experiences"
@@ -317,7 +318,8 @@
           "enabled": true,
           "ids": [
             134639111,
-            9705884537
+            9705884537,
+            8639319551
           ],
           "expiresAt": 0,
           "note": "Users licensed for all personally owned experiences"
@@ -496,7 +498,8 @@
           "enabled": true,
           "ids": [
             9705884537,
-            8910851218
+            8910851218,
+            8639319551
           ],
           "expiresAt": 0,
           "note": "Users licensed for all personally owned JVCinema experiences"
